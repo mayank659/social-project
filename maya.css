@@ -1,0 +1,157 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: arial;
+    box-sizing: border-box;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+body{
+    background-size: cover;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+.logopng{
+    background: url(me.jpg);
+    height:200px;
+    width:220px;
+    padding: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    width:50%;
+    min-height:100dvh;
+    transition:transform 0.4s ease;
+}
+.logo h1{
+    color: royalblue;
+    letter-spacing: 4px;
+    font-size: 5rem;
+}
+.main{
+    display: flex;
+}
+.login{
+    display: flex;
+    flex-direction: column;
+    width:80%;
+    justify-content: center ;
+    padding: 20px;
+    background: transparent;
+    backdrop-filter: blur(20px);
+}
+.arrange{
+     display: flex;
+    flex-direction: column;
+    justify-content: center ;
+    align-items: center;
+    gap:20px;
+    border: 2px solid white;
+    padding: 25px;
+    border-radius: 2rem;
+}
+.arrange h1{
+    color:white;
+    font-size: 3rem;
+    font-weight: 600;
+}
+.input{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    width:100%;
+}
+.username{
+    padding: 15px;
+    width:100%;
+    border-radius: 2rem;
+    border:2px solid white;
+    outline: none;
+    font-size: large;
+}
+.username::placeholder{
+    color: rgb(28, 22, 22);
+    text-align: center;
+}
+.btn{
+    background: black;
+    padding: 20px;
+    width:100%;
+    color:white;
+    border-radius: 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+    cursor: pointer;
+    border:none;
+}
+.link{
+    color:rgb(47, 250, 7);
+}
+.logo:hover{
+    transform: scale(1.2);
+}
+
+.folder{
+    background:url(https://www.satyamdwivedi.com/wp-content/uploads/2014/11/bg-02.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:100dvh;
+    width:50vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition:transform 0.4s ease;
+}
+.folder:hover{
+    transform: scale(1.2);
+}
+span{
+    color:white;
+}
+
+i{
+    position: absolute;
+    right:65px;
+    top:42%;
+    color:green;
+    cursor: pointer;
+}
+.ru{
+    flex-direction: column;
+}
+#pass,#pas,#pss{
+    margin-left: 19px;
+    margin-top: 10px;
+}
+.mo{
+    flex-direction: column;
+}
+.ju{
+    flex-direction: column;
+}
+.textw{
+    position: absolute;
+    right:20%;
+    top:10%;
+    background: royalblue;
+    padding: 20px 30px;
+    color:white;
+    border-radius: 1rem;
+    z-index: 9999;
+}
+#ico{
+    position: absolute;
+    right:65px;
+    top:50%;
+    color:green;
+    cursor: pointer;
+}

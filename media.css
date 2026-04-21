@@ -1,0 +1,27 @@
+@media only screen and (max-width:600px){
+    
+    .folder{
+        width:100%;
+    }
+    .logo{
+        min-height: 10px;
+        width:100%;
+        flex-direction: row;
+        position: relative;
+    }
+    .logo h1{
+        font-size: 1.9rem;
+    }
+    .logopng{
+        height:90px;
+        width:50px;
+        background-size: contain;
+    }
+    .main{
+        flex-direction: column;
+    }
+    .textw{
+        right:28%;
+        top:15%;
+    }
+}

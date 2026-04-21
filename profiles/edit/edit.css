@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100dvh;
+    gap:20px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+  border-radius: 2rem;
+    align-items: center;
+    padding: 50px;
+ /*    background: rgb(23, 97, 71,0.7); */
+    border:2px solid rgb(23, 97, 71,0.7);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    font-size: 1.5rem;
+}
+.one h3{
+    font-weight: 300;
+}
+.one{
+    display: flex;
+    width:60vw;
+}
+.text{
+    font-size: 2.2rem;
+    font-weight: 600;
+    color:royalblue;
+}
+.uploadphoto h3{
+    flex:1;
+    text-transform: capitalize;
+}
+.up{
+    background: rgb(23, 97, 71,0.7);
+    padding: 10px;
+    border-radius: 1rem;
+    cursor: pointer;
+    color:white;
+}
+.updatename{
+    flex-direction: column;
+    gap:15px;
+}
+#upload{
+    font-size: 1.3rem;
+    padding: 15px 20px 15px 20px;
+    border-radius: 2rem;
+    border:2px solid black;
+    outline:0;
+}
+.btn{
+    padding: 20px;
+    border-radius: 2rem;
+    border:none;
+    font-size: 1.3rem;
+    font-weight: 600;
+    background: black;
+    color:white;
+    cursor: pointer;
+}
+.try{
+    padding:1rem;
+    color:white;
+    font-size: larger;
+    border-radius: 5px;
+    background: royalblue;
+}

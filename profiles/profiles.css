@@ -1,0 +1,391 @@
+* {
+    padding: 0;
+    margin: 0;
+    ;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 8vh;
+}
+
+.welcome {
+    width: 100%;
+    text-align: center;
+    font-size: 2.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+}
+
+.user {
+    color: rgb(23, 97, 71);
+}
+
+.head {
+    margin-top: 2rem;
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.img {
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    /*    background: url(hari.png); */
+    transition: transform 0.3s ease;
+}
+
+.detail {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.prodetail {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: larger;
+}
+
+.edit {
+    padding: 15px;
+    border-radius: 9px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit:hover {
+    background: rgb(142, 142, 152, 0.2);
+}
+
+.fa-gear {
+    font-size: 1.9rem;
+}
+
+.prodetails {
+    display: flex;
+    gap: 4rem;
+    color: rgb(93, 82, 82);
+}
+
+.num {
+    color: black;
+}
+
+.image {
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.highlight {
+    display: flex;
+    gap: 20px;
+}
+
+.high{
+    height: 96px;
+    width: 96px;
+    margin-left: 15%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.postico{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.line{
+        height:1px;
+        width:80%;
+        background: black;
+}
+.posts{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.nopost{
+    font-size: 5rem;
+    font-weight: 600;
+}
+.post2{
+    display: flex;
+    flex-direction: column;
+    padding:20px;
+    justify-content: center;
+    align-items: center;
+}
+.post3{
+    display: flex;
+    flex-direction: column;
+   box-shadow: 10px 12px 20px rgb(242, 237, 237);
+    padding:40px;
+    border-radius: 1.8rem;
+    width:80%;
+    gap:30px;
+}
+.posth{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.username{
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.postb{
+    border:2px solid black;
+    padding:20px;
+    border-radius: 2rem;
+    line-height: 1.7;
+    font-size: 1.2rem;
+    width:100%;
+    text-wrap: wrap;
+    white-space: normal;
+    word-wrap: break-word;
+}
+.postdp{
+    height:50px;
+    width:50px;
+    border-radius: 50%;
+}
+.sec{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    cursor: pointer;
+}
+.threedot{
+    cursor: pointer;
+}
+.likenav{
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+.cursor{
+    cursor: pointer;
+}
+.rd{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    text-decoration: none;
+    color:black;
+}
+.posttime{
+    margin-left: 20px;
+    font-weight: 300;
+}
+#postd{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    height:100%;
+    width:100%;
+    top:0;
+    z-index: 9;
+    background: rgb(128, 128, 128,0.2);
+}
+.postdel1{
+    display: flex;
+    flex-direction: column;
+   border-radius: 2rem;
+    width:60%;
+   
+    text-align: center;
+    border-collapse: collapse;
+   
+}
+.postdel2{
+    background: royalblue;
+    border-top-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    padding: 10px;
+    color:white;
+    font-weight: 600;
+     font-size: 2rem;
+    
+}
+.del{
+    background: white;
+    padding: 10px;
+    color:red;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.cancel{
+     background: white;
+    padding: 10px;
+    color:black;
+    font-size: 1.5rem;
+   border-bottom-left-radius: 2rem;
+   border-bottom-right-radius: 2rem;
+    cursor: pointer;
+}
+#postd.active{
+    display: flex;
+}
+
+#img.act{
+    transform: scale(2.5) translate(60%,50%);
+}
+.postph{
+    height: 500px;
+    width:69vw;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: block;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+.postph1{
+    height:500px;
+    transition: all 0.3 ease;
+} 
+#postlike{
+    position: fixed;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    top:0;
+    z-index: 2;
+    height: 100%;
+    width: 100%;
+    background: rgb(128, 128, 128,0.3);
+}
+.post table{
+    border-collapse: collapse;
+    border-radius: 2rem;
+    width:40vw;
+    height:auto;
+    overflow: hidden;
+}
+.post tr{
+    height: 60px;
+    text-align: center;
+}
+.post th{
+    background: royalblue;
+    font-size: 1.4rem;
+    color: white;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.post td{
+    background: white;
+     cursor: pointer;
+     font-size: large;
+}
+.post{
+    position: relative;
+}
+.fa-xmark{
+    position: absolute;
+    z-index: 999;
+    top:-20px;
+    right:-45px;
+    font-size: 2rem;
+    color: red;
+    cursor: pointer;
+}
+.countlike{
+    cursor:pointer;
+}
+
+@media (max-width:600px) {
+    .post2{
+        padding: 10px;
+    }
+    .post3{
+        width : 95%;
+        padding: 20px;
+    }
+    #postph1{
+        height:200px;
+    }
+    .postph{
+        height:200px;
+        width :100%;
+    }
+    .cursor{
+        height: 40px !important;
+        width : 40px !important;
+    }
+    .postb{
+        padding: 10px 15px;
+    }
+    .welcome{
+        font-size: 1rem;
+    }
+    .img{
+        height: 70px;
+        width: 70px;
+    }
+    #img.act{
+       transform: scale(3.5) translate(55%,50%);
+    }
+    .image{
+        height: 70px;
+        width: 70px;
+    }
+    .detail {
+    width: 70%;
+    gap: 5px;
+    }
+    .prodetail {
+    gap: 5px;
+    flex-direction: column;
+    font-size: medium;
+    width : 100%;
+    }
+    .head{
+      margin-top:10px;
+      gap: 10px;
+    }
+    .edit {
+     padding: 10px;
+     border-radius: 9px;
+     border: none;
+     cursor: pointer;
+    }
+    .fa-gear{
+        font-size: 1rem;
+    }
+    .prodetails{
+        gap:1rem;
+        font-size: 0.8rem;
+    }
+    .highlight{
+        gap:10px;
+    }
+    .high{
+        width:50px;
+        height:50px;
+        overflow: hidden;
+    }
+    .meeka{
+        width: 50px;
+        height: 50px;
+    }
+}

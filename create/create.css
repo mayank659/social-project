@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    box-shadow: 10px 12px 20px rgb(242, 237, 237);
+    padding: 3rem;
+    justify-content: center;
+    align-self: center;
+    border-radius: 2rem;
+}
+form{
+    width:60%;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    font-size: 2rem;
+    font-weight: 700;
+    color:royalblue;
+}
+#text{
+    width:100%;
+    padding: 20px;
+    max-height: 40vh;
+    min-height: 40vh;
+    max-width:50vw;
+    min-width: 50vw;
+    border-radius: 2rem;
+    resize: none;
+    font-size: larger;
+}
+.post{
+    padding: 20px;
+    background: black;
+    color:white;
+    border-radius: 2rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.alert{
+    padding:1rem;
+    color:white;
+    font-size: larger;
+    border-radius: 5px;
+    background: royalblue;
+}
+.image{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    width:100%;
+    font-size: 1.5rem;
+    align-items: center;
+    font-weight: 500;
+}
+.txt{
+    padding: 20px;
+    background: red;
+    font-size: 1rem;
+    color:white;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.mayaon{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+.txt:hover{
+   background: rgb(255, 31, 31);
+}
+
+@media (max-width:600px) {
+    .main{
+        padding: 1rem;
+        gap:10px;
+    }
+    form{
+        width: 90%;
+        
+    }
+    #text{
+      width:100%;
+      padding: 20px;
+      max-height: 40vh;
+      min-height: 40vh;
+      max-width:75vw;
+      min-width: 75vw;
+      border-radius: 2rem;
+      resize: none;
+      font-size: larger;
+    }
+}
